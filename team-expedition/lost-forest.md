@@ -184,7 +184,7 @@ title: "Lost Forest"
 | <img src="../img/items/wraith-silent-manuscript.png" width="24" alt=""> Wraith: Silent Manuscript | 1 | 0.09% |
 | <img src="../img/items/teck-1-booster.png" width="24" alt=""> Teck.1 Booster | 1 | 0.28% |
 | <img src="../img/items/gold-collar.png" width="24" alt=""> Gold Collar | 1 | 0.46% |
-| <img src="../img/items/s-smateria-s-2.png" width="24" alt=""> %s%sMateria%s | 1 | 0.56% |
+| <img src="../img/materia/basic-dark-materia.png" width="24" alt=""> Basic Dark Materia | 1 | 0.56% |
 | <img src="../img/items/wild-ring.png" width="24" alt=""> Wild Ring | 1 | 0.93% |
 | <img src="../img/items/legend-code-case.png" width="24" alt=""> Legend Code Case | 1 | 1.11% |
 | <img src="../img/items/luckbringer-shard.png" width="24" alt=""> Luckbringer Shard | 2 | 1.11% |

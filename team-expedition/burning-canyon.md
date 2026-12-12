@@ -195,7 +195,7 @@ Savage roars suddenly sounded in the canyon, beware of the Orcs
 | <img src="../img/items/primal-force.png" width="24" alt=""> Primal Force | 1 | 0.52% |
 | <img src="../img/items/legendary-monster-crystal.png" width="24" alt=""> Legendary Monster Crystal | 1 | 0.62% |
 | <img src="../img/items/omni-skin-shard.png" width="24" alt=""> Omni Skin Shard | 1 | 0.73% |
-| <img src="../img/items/s-smateria-s-2.png" width="24" alt=""> %s%sMateria%s | 1 | 1.04% |
+| <img src="../img/materia/basic-dark-materia.png" width="24" alt=""> Basic Dark Materia | 1 | 1.04% |
 | <img src="../img/items/legend-code-case.png" width="24" alt=""> Legend Code Case | 1 | 1.04% |
 | <img src="../img/items/exquisite-inscription-ink.png" width="24" alt=""> Exquisite Inscription Ink | 1 - 3 | 1.04% |
 | <img src="../img/items/hell-decimated-skin-shard.png" width="24" alt=""> Hell-Decimated Skin Shard | 1 - 2 | 1.04% |

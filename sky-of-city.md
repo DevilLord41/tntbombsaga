@@ -425,8 +425,8 @@ The game doesn't say which units are the "targets" of each colour. The stage hin
 | <img src="img/items/legend-moss.png" width="24" alt=""> Legend Moss | 1 | 0.50% |
 | <img src="img/items/legend-plume.png" width="24" alt=""> Legend Plume | 1 | 0.50% |
 | <img src="img/items/legend-necklace.png" width="24" alt=""> Legend Necklace | 1 | 0.50% |
-| <img src="img/items/s-smateria-s-3.png" width="24" alt=""> %s%sMateria%s | 1 | 0.50% |
-| <img src="img/items/s-smateria-s-4.png" width="24" alt=""> %s%sMateria%s | 1 | 0.50% |
+| <img src="img/materia/rare-fire-materia.png" width="24" alt=""> Rare Fire Materia | 1 | 0.50% |
+| <img src="img/materia/rare-ice-materia.png" width="24" alt=""> Rare Ice Materia | 1 | 0.50% |
 | <img src="img/items/glory-bead.png" width="24" alt=""> Glory Bead | 1 | 1.00% |
 | <img src="img/items/abo-scarf.png" width="24" alt=""> Abo Scarf | 1 | 1.00% |
 | <img src="img/items/heroic-bracer.png" width="24" alt=""> Heroic Bracer | 1 | 1.00% |
@@ -480,8 +480,8 @@ Final battle with the enraged Bull King
 | <img src="img/items/phantom-wings.png" width="24" alt=""> Phantom Wings | 1 | 1.20% |
 | <img src="img/items/holy-wings.png" width="24" alt=""> Holy Wings | 1 | 1.20% |
 | <img src="img/items/lv-5-blessing-gem.png" width="24" alt=""> Lv.5 Blessing Gem | 1 - 2 | 1.20% |
-| <img src="img/items/s-smateria-s-5.png" width="24" alt=""> %s%sMateria%s | 1 | 1.20% |
-| <img src="img/items/s-smateria-s-6.png" width="24" alt=""> %s%sMateria%s | 1 | 1.20% |
+| <img src="img/materia/rare-light-materia.png" width="24" alt=""> Rare Light Materia | 1 | 1.20% |
+| <img src="img/materia/rare-dark-materia.png" width="24" alt=""> Rare Dark Materia | 1 | 1.20% |
 | <img src="img/items/bamboo-hat.png" width="24" alt=""> Bamboo Hat | 1 | 1.20% |
 | <img src="img/items/jasper-blades.png" width="24" alt=""> Jasper Blades | 1 | 1.20% |
 | <img src="img/items/abo-scarf.png" width="24" alt=""> Abo Scarf | 1 | 1.20% |
@@ -524,8 +524,8 @@ The ancient Desert Queen had been resurrected, a human sacrifice was underway
 
 | Item | Number | Probability |
 |---|---|---|
-| <img src="img/items/s-smateria-s-7.png" width="24" alt=""> %s%sMateria%s | 1 | 0.06% |
-| <img src="img/items/s-smateria-s-8.png" width="24" alt=""> %s%sMateria%s | 1 | 0.06% |
+| <img src="img/materia/legendary-fire-materia.png" width="24" alt=""> Legendary Fire Materia | 1 | 0.06% |
+| <img src="img/materia/legendary-ice-materia.png" width="24" alt=""> Legendary Ice Materia | 1 | 0.06% |
 | <img src="img/items/immortal-wings-blueprint.png" width="24" alt=""> Immortal Wings Blueprint | 1 | 0.30% |
 | <img src="img/items/immortal-pendant-blueprint.png" width="24" alt=""> Immortal Pendant Blueprint | 1 | 0.30% |
 | <img src="img/items/dragon-earrings.png" width="24" alt=""> Dragon Earrings | 1 | 0.60% |
@@ -575,8 +575,8 @@ The next target of all-conquering Beastking is your head.
 
 | Item | Number | Probability |
 |---|---|---|
-| <img src="img/items/s-smateria-s-9.png" width="24" alt=""> %s%sMateria%s | 1 | 0.06% |
-| <img src="img/items/s-smateria-s-10.png" width="24" alt=""> %s%sMateria%s | 1 | 0.06% |
+| <img src="img/materia/legendary-light-materia.png" width="24" alt=""> Legendary Light Materia | 1 | 0.06% |
+| <img src="img/materia/legendary-dark-materia.png" width="24" alt=""> Legendary Dark Materia | 1 | 0.06% |
 | <img src="img/items/immortal-wings-blueprint.png" width="24" alt=""> Immortal Wings Blueprint | 1 | 0.30% |
 | <img src="img/items/immortal-pendant-blueprint.png" width="24" alt=""> Immortal Pendant Blueprint | 1 | 0.30% |
 | <img src="img/items/dragon-crystal.png" width="24" alt=""> Dragon Crystal | 1 | 0.49% |
@@ -633,12 +633,12 @@ There's a mysterious power in the tundra
 | <img src="img/items/immortal-wings.png" width="24" alt=""> Immortal Wings | 1 | 0.06% |
 | <img src="img/items/immortal-pendant.png" width="24" alt=""> Immortal Pendant | 1 | 0.06% |
 | <img src="img/items/immortal-ring.png" width="24" alt=""> Immortal Ring | 1 | 0.06% |
-| <img src="img/items/s-smateria-s-8.png" width="24" alt=""> %s%sMateria%s | 1 | 0.06% |
+| <img src="img/materia/legendary-ice-materia.png" width="24" alt=""> Legendary Ice Materia | 1 | 0.06% |
 | <img src="img/items/immortal-wings-blueprint.png" width="24" alt=""> Immortal Wings Blueprint | 1 | 0.31% |
 | <img src="img/items/immortal-pendant-blueprint.png" width="24" alt=""> Immortal Pendant Blueprint | 1 | 0.31% |
 | <img src="img/items/phantom-wings.png" width="24" alt=""> Phantom Wings | 1 | 1.23% |
 | <img src="img/items/holy-wings.png" width="24" alt=""> Holy Wings | 1 | 1.23% |
-| <img src="img/items/s-smateria-s-4.png" width="24" alt=""> %s%sMateria%s | 1 | 1.23% |
+| <img src="img/materia/rare-ice-materia.png" width="24" alt=""> Rare Ice Materia | 1 | 1.23% |
 | <img src="img/items/gold-bracer.png" width="24" alt=""> Gold Bracer | 1 | 1.23% |
 | <img src="img/items/fang-bracer.png" width="24" alt=""> Fang Bracer | 1 | 1.23% |
 | <img src="img/items/ring-of-skin.png" width="24" alt=""> Ring of Skin | 1 | 1.23% |
@@ -688,10 +688,10 @@ Dark forces kept invading the Darkest Realm
 | <img src="img/items/immortal-ring.png" width="24" alt=""> Immortal Ring | 1 | 0.06% |
 | <img src="img/items/immortality.png" width="24" alt=""> Immortality | 1 | 0.06% |
 | <img src="img/items/immortal-tale.png" width="24" alt=""> Immortal Tale | 1 | 0.06% |
-| <img src="img/items/s-smateria-s-10.png" width="24" alt=""> %s%sMateria%s | 1 | 0.06% |
+| <img src="img/materia/legendary-dark-materia.png" width="24" alt=""> Legendary Dark Materia | 1 | 0.06% |
 | <img src="img/items/recovery-wings.png" width="24" alt=""> Recovery Wings | 1 | 1.23% |
 | <img src="img/items/deathwing.png" width="24" alt=""> Deathwing | 1 | 1.23% |
-| <img src="img/items/s-smateria-s-6.png" width="24" alt=""> %s%sMateria%s | 1 | 1.23% |
+| <img src="img/materia/rare-dark-materia.png" width="24" alt=""> Rare Dark Materia | 1 | 1.23% |
 | <img src="img/items/gold-bracer.png" width="24" alt=""> Gold Bracer | 1 | 1.23% |
 | <img src="img/items/fang-bracer.png" width="24" alt=""> Fang Bracer | 1 | 1.23% |
 | <img src="img/items/ring-of-skin.png" width="24" alt=""> Ring of Skin | 1 | 1.23% |
@@ -743,14 +743,14 @@ In the rough sea, a ghost train on the sea suddenly appeared. It takes an invita
 | <img src="img/items/immortal-ring.png" width="24" alt=""> Immortal Ring | 1 | 0.06% |
 | <img src="img/items/immortality.png" width="24" alt=""> Immortality | 1 | 0.06% |
 | <img src="img/items/immortal-tale.png" width="24" alt=""> Immortal Tale | 1 | 0.06% |
-| <img src="img/items/s-smateria-s-10.png" width="24" alt=""> %s%sMateria%s | 1 | 0.06% |
+| <img src="img/materia/legendary-dark-materia.png" width="24" alt=""> Legendary Dark Materia | 1 | 0.06% |
 | <img src="img/items/recovery-wings.png" width="24" alt=""> Recovery Wings | 1 | 1.22% |
 | <img src="img/items/deathwing.png" width="24" alt=""> Deathwing | 1 | 1.22% |
 | <img src="img/items/covert-codex.png" width="24" alt=""> Covert Codex | 1 | 1.22% |
 | <img src="img/items/pharaoh-staff.png" width="24" alt=""> Pharaoh Staff | 1 | 1.22% |
 | <img src="img/items/ring-of-skin.png" width="24" alt=""> Ring of Skin | 1 | 1.22% |
 | <img src="img/items/primal-force.png" width="24" alt=""> Primal Force | 1 | 1.22% |
-| <img src="img/items/s-smateria-s-6.png" width="24" alt=""> %s%sMateria%s | 1 | 1.83% |
+| <img src="img/materia/rare-dark-materia.png" width="24" alt=""> Rare Dark Materia | 1 | 1.83% |
 | <img src="img/items/refine-stone-iii.png" width="24" alt=""> Refine Stone III | 2 | 2.44% |
 | <img src="img/items/amethyst-2.png" width="24" alt=""> Amethyst | 1 | 2.44% |
 | <img src="img/items/epic-forge-hammer.png" width="24" alt=""> Epic Forge Hammer | 1 | 3.05% |
@@ -801,9 +801,9 @@ It seemed as if the earth shook with the roar. The boss had finally come.
 | <img src="img/items/immortal-ring.png" width="24" alt=""> Immortal Ring | 1 | 0.08% |
 | <img src="img/items/immortality.png" width="24" alt=""> Immortality | 1 | 0.08% |
 | <img src="img/items/immortal-tale.png" width="24" alt=""> Immortal Tale | 1 | 0.08% |
-| <img src="img/items/s-smateria-s-11.png" width="24" alt=""> %s%sMateria%s | 1 | 0.08% |
+| <img src="img/materia/legendary-earth-materia.png" width="24" alt=""> Legendary Earth Materia | 1 | 0.08% |
 | <img src="img/items/fate-wings.png" width="24" alt=""> Fate Wings | 1 | 0.15% |
-| <img src="img/items/s-smateria-s-12.png" width="24" alt=""> %s%sMateria%s | 1 | 2.56% |
+| <img src="img/materia/rare-earth-materia.png" width="24" alt=""> Rare Earth Materia | 1 | 2.56% |
 | <img src="img/items/covert-codex.png" width="24" alt=""> Covert Codex | 1 | 3.01% |
 | <img src="img/items/ring-of-skin.png" width="24" alt=""> Ring of Skin | 1 | 3.01% |
 | <img src="img/items/primal-force.png" width="24" alt=""> Primal Force | 1 | 3.01% |

@@ -186,10 +186,10 @@ In celebration of the wine fest, the warriors have gathered in this pirate-theme
 | Item | Number | Probability |
 |---|---|---|
 | <img src="../img/items/wraith-silent-manuscript.png" width="24" alt=""> Wraith: Silent Manuscript | 1 | 0.10% |
-| <img src="../img/items/s-smateria-s.png" width="24" alt=""> %s%sMateria%s | 1 | 0.38% |
+| <img src="../img/materia/advanced-dark-materia.png" width="24" alt=""> Advanced Dark Materia | 1 | 0.38% |
 | <img src="../img/items/jasper-blades.png" width="24" alt=""> Jasper Blades | 1 | 0.43% |
 | <img src="../img/items/legend-code-case.png" width="24" alt=""> Legend Code Case | 1 | 0.95% |
-| <img src="../img/items/s-smateria-s-2.png" width="24" alt=""> %s%sMateria%s | 1 | 0.95% |
+| <img src="../img/materia/basic-dark-materia.png" width="24" alt=""> Basic Dark Materia | 1 | 0.95% |
 | <img src="../img/items/omni-skin-shard.png" width="24" alt=""> Omni Skin Shard | 1 | 1.43% |
 | <img src="../img/items/skill-book-iv.png" width="24" alt=""> Skill Book IV | 1 | 1.43% |
 | <img src="../img/items/mech-wreck-iii.png" width="24" alt=""> Mech Wreck III | 1 | 1.43% |
